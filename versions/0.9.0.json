@@ -1,0 +1,17 @@
+{
+ "version": "0.9.0",
+ "platforms": {
+  "windows-x86_64-nsis": {
+   "url": "https://raw.githubusercontent.com/rexphantome/hopla-releases/main/Hopla_0.9.0_x64-setup.exe",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRTlacndoVHBSaDl3NjM2Z2pNd1U3OU9BQ01GUC9NQXprWEdMcFdXMzJUNlBDVE9qYlZGQ3hVVnI3UjNiWndMS21GeHAzdUl1ZTV5NmRiaTFjcy82ZXFkN3lyOUlGNVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU0OTYxCWZpbGU6SG9wbGFfMC45LjBfeDY0LXNldHVwLmV4ZQpnTDhHbmNvdEtvSEdncmNCOTlvRElpRWdaNnBtMEpPZXFwYjNkUGZqVndNeWdMT2gyeUdGZmJOWmtqSEhqTDdwQ0lOVkJjQVFiZGZhWXRmNHdqSUpCZz09Cg=="
+  },
+  "linux-x86_64-deb": {
+   "url": "https://raw.githubusercontent.com/rexphantome/hopla-releases/main/Hopla_0.9.0_amd64.deb",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRTlacndoVHBSaDFOQzFQQmJ3MzlLSkRzV1FlY0I3NXFORVRyV0VpYTJCWkxmOWJkSmtSZExPeHo0S0FtSzZWbTRVRFdDbjdHZFM2T1lFeGVSdStmY1RabTgzYmpXeWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU0ODU0CWZpbGU6SG9wbGFfMC45LjBfYW1kNjQuZGViCkdkYlZURUxYdGVOZ0NlcWhTN0UxTnBmZFhobWFScFdQUnJxVWV1NkNTeTAwR3RHT3lRcWJLejZjUk5UMWtuaGU2OVYwS3g4aUtCYTBKUVhSN25EWUJnPT0K"
+  },
+  "android": {
+   "url": "https://raw.githubusercontent.com/rexphantome/hopla-releases/main/Hopla_0.9.0.apk",
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRTlacndoVHBSaHh1RXd4NHZ0K0h3c1lSVDFNcHEzTzVYdndvMFVRbVFnQzU3SUgrTTYxZWZ4RHA4UUlNQTFFRlA0L2FKT0pQM0g1NmtSdkg2eVhEYTA0RlJMcXNwVXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU0ODU0CWZpbGU6SG9wbGFfMC45LjAuYXBrCmVncUE2T2tuYlcwMTUyekVPYlJjN29PMnl3eFhkYlBjNnNYTktUbllWZGpmd2E2REtkeUlVUkkwME1tUEM5dnlzNnE0Y3h2aHQzdUkzL1cyRnNKZkNRPT0K"
+  }
+ }
+}

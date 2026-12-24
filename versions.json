@@ -1,0 +1,24 @@
+{
+ "versions": [
+  {
+   "version": "0.9.0",
+   "date": "2026-12-25",
+   "notes": "Verrouiller un PC depuis le téléphone, capture directe, onglet Mods, mode clair et couleurs, enceinte corrigée sur Android."
+  },
+  {
+   "version": "0.8.0",
+   "date": "2026-12-24",
+   "notes": "Onglet Mods, mode clair et couleurs."
+  },
+  {
+   "version": "0.7.0",
+   "date": "2026-12-24",
+   "notes": "Enceinte Bluetooth (elle n'apparaît pas toujours sur Android)."
+  },
+  {
+   "version": "0.6.1",
+   "date": "2026-12-24",
+   "notes": "Avant l'enceinte et les mods."
+  }
+ ]
+}
