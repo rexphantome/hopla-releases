@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "0.9.1",
+   "date": "2026-12-25",
+   "notes": "Sur téléphone, la barre du bas défile et garde Mods et Réglages en place. Annuler un envoi efface le morceau déjà reçu."
+  },
+  {
    "version": "0.9.0",
    "date": "2026-12-25",
    "notes": "Verrouiller un PC depuis le téléphone, capture directe, onglet Mods, mode clair et couleurs, enceinte corrigée sur Android."
