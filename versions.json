@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "0.10.0",
+   "date": "2026-12-25",
+   "notes": "Installe un mod depuis un fichier : « Mods », « Ajouter un mod », « Installer depuis un fichier ». Il tourne à part, sans Internet, et tu vois ses autorisations avant de l'installer. Le fichier .md de « Créer » explique à une IA comment en écrire un."
+  },
+  {
    "version": "0.9.2",
    "date": "2026-12-25",
    "notes": "Nouvel onglet « Verrouiller » pour verrouiller tes PC. Dans « Mods », deux boutons en haut : « Ajouter un mod » montre tous les mods de l'app, « Créer » donne un fichier .md à confier à une IA pour inventer un mod."
