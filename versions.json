@@ -1,6 +1,11 @@
 {
  "versions": [
   {
+   "version": "0.9.2",
+   "date": "2026-12-25",
+   "notes": "Nouvel onglet « Verrouiller » pour verrouiller tes PC. Dans « Mods », deux boutons en haut : « Ajouter un mod » montre tous les mods de l'app, « Créer » donne un fichier .md à confier à une IA pour inventer un mod."
+  },
+  {
    "version": "0.9.1",
    "date": "2026-12-25",
    "notes": "Sur téléphone, la barre du bas défile et garde Mods et Réglages en place. Annuler un envoi efface le morceau déjà reçu."
